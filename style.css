@@ -1,0 +1,202 @@
+
+/* Basic Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Georgia', serif;
+}
+
+body {
+    background: #ffffff;
+    color: #111111;
+    line-height: 1.7;
+}
+
+/* Navigation Bar */
+header {
+    background: #111111;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #aaaaaa;
+    border-bottom: 1px solid white;
+}
+
+/* Home Page */
+.hero {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: #eeeeee;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    color: #111111;
+    margin-bottom: 12px;
+}
+
+.hero-content h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    max-width: 600px;
+    margin: 15px auto 25px;
+    color: #555555;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background: #111111;
+    color: white;
+    padding: 12px 25px;
+    border: 1px solid #111111;
+    border-radius: 3px;
+    text-decoration: none;
+    margin: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    color: black;
+}
+
+/* Content Pages */
+.container {
+    max-width: 900px;
+    margin: 45px auto;
+    padding: 20px;
+}
+
+.container h1 {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+.card {
+    background: #f5f5f5;
+    padding: 28px;
+    margin-bottom: 22px;
+    border-left: 4px solid #111111;
+    border-radius: 3px;
+}
+
+.card h2 {
+    margin-bottom: 15px;
+    border-bottom: 1px solid #cccccc;
+    padding-bottom: 8px;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #111111;
+    color: white;
+}
+
+/* Contact Form */
+input, textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0 18px;
+    border: 1px solid #999999;
+    border-radius: 3px;
+    background: white;
+}
+
+input:focus, textarea:focus {
+    outline: 2px solid #333333;
+}
+
+textarea {
+    min-height: 120px;
+}
+
+/* Footer */
+footer {
+    background: #111111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .container {
+        padding: 12px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
+
+/* Print Resume */
+@media print {
+    header, footer, .btn {
+        display: none;
+    }
+
+    body {
+        background: white;
+        color: black;
+    }
+
+    .card {
+        box-shadow: none;
+        border: 1px solid #999;
+    }
+}
